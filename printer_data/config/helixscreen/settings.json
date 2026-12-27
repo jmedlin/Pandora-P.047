@@ -60,6 +60,9 @@
       "bed_occupancy": {
         "last_occupied": "{\"filename\":\"AirTag_boot_Noise_amp0p30_TPU_1h31m.gcode\",\"job_id\":\"000201\",\"object_height\":50.4,\"start_time\":1797507961.8279278}"
       },
+      "capability_overrides": {
+        "z_tilt": "enable"
+      },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
         "load_filament": {
@@ -123,7 +126,7 @@
             "temperature_sensor EBB36",
             "temperature_sensor raspberry_pi"
           ],
-          "timestamp": "2026-12-27T21:47:39Z"
+          "timestamp": "2026-12-27T22:00:50Z"
         },
         "optional": []
       },
@@ -315,10 +318,7 @@
         "hotend": "extruder"
       },
       "type": "Custom/Other",
-      "wizard_completed": true,
-      "capability_overrides": {
-        "z_tilt": "enable"
-      }
+      "wizard_completed": true
     },
     "show_printer_switcher": false
   },
