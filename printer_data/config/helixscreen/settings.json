@@ -314,6 +314,11 @@
         }
       },
       "printer_name": "Pandora P.047",
+      "remote_screen": {
+        "control": true,
+        "enabled": true
+      },
+      "remote_screen_webcam_uid": "88292494-5264-4f30-b7a8-fb5efcfa8729",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
