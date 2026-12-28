@@ -19,7 +19,7 @@
     "gpu_blur_blocked": false,
     "rotate": 180,
     "rotation_probed": true,
-    "screensaver_type": "pipes",
+    "screensaver_type": "maze",
     "sleep_sec": 3600,
     "theme": "cupertino"
   },
