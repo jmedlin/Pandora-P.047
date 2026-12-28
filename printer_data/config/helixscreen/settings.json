@@ -21,7 +21,7 @@
     "rotation_probed": true,
     "screensaver_type": "toasters",
     "sleep_sec": 3600,
-    "theme": "cupertino"
+    "theme": "helixscreen"
   },
   "gcode_viewer": {
     "tube_sides": 4
