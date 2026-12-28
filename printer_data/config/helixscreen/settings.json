@@ -212,8 +212,8 @@
       "panel_widgets": {
         "home": {
           "default": {
-            "hash": "01aed22747fe7d68",
-            "signature": "medium|12|8|||ams_is_tool_changer=0,ams_slot_count=0,filament_sensor_count=0,home_dryer_available=0,led_controllable=1,printer_has_chamber=1,printer_has_spoolman=0,printer_is_enclosed=0|table=1"
+            "hash": "929c39c49c77dbfb",
+            "signature": "medium|12|8|||ams_is_tool_changer=0,ams_slot_count=0,filament_sensor_count=0,home_dryer_available=0,led_controllable=1,printer_has_chamber=1,printer_has_spoolman=1,printer_is_enclosed=0|table=1"
           },
           "grid": "12x8",
           "main_page_index": 0,
@@ -281,6 +281,14 @@
                   },
                   "enabled": true,
                   "id": "led",
+                  "row": 2,
+                  "rowspan": 2
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "active_spool",
                   "row": 2,
                   "rowspan": 2
                 },
